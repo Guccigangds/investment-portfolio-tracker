@@ -1,7 +1,7 @@
 # investment-portfolio-tracker
  An investment portfolio tracker is a website designed to monitor your investment portfolio. It allows you to import trading statistics—such as P&amp;L data—from MT5, display detailed portfolio information, and compile statistics into a personalized dashboard.
 เริ่มสร้าง 
- 1. เข้า Git bash ต้องอยู่ใน path ~/investment-portfolio-tracker (main) 
+ 1. เข้า Git bash ต้องอยู่ใน path ~/investment-portfolio-tracker (main) >> cd ~/investment-portfolio-tracker
  2. สร้าง Folder mkdir frontend backend docs
  3. เช็ค>> ls
  4. Git ไม่track folder เปล่าดังนั้นถ้า frontend, backend, docs ว่างเปล่า Git จะไม่เอา folder พวกนี้ขึ้น GitHub ให้สร้าง .gitkeep
