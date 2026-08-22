@@ -10,3 +10,4 @@
  7. git add .
  8. git commit -m "chore: add project structure"
  9. git push origin main
+ 10. code . จะเด้งไป VS code โฟลเดอร์ที่เราเรียกคำสั่งจาก Gitbash
